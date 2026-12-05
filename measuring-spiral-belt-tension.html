@@ -306,6 +306,44 @@
             color: var(--navy);
         }
 
+        .figure {
+            margin: 30px 0;
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            overflow: hidden;
+            background: #fbfdff;
+        }
+
+        .figure img {
+            display: block;
+            width: 100%;
+            height: auto;
+        }
+
+        .figure .placeholder {
+            display: none;
+            min-height: 260px;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 24px;
+            border-bottom: 2px dashed var(--cyan);
+            background: #eef8fd;
+            color: var(--blue);
+            font-weight: 800;
+            font-family: "Courier New", monospace;
+        }
+
+        .figure.missing img { display: none; }
+        .figure.missing .placeholder { display: flex; }
+
+        .figure figcaption {
+            padding: 14px 18px;
+            color: var(--muted);
+            font-size: 14px;
+            border-top: 1px solid var(--border);
+        }
+
         .website-note {
             margin-top: 42px;
             padding: 26px;
@@ -720,6 +758,20 @@
                data-it="BELTPRO può eseguire misurazioni dirette della tensione mediante un misuratore su sistemi a spirale con nastri metallici o plastici in funzione.">
                 BELTPRO can perform direct belt tension measurements using a tension gauge on operating metal or plastic spiral conveyor systems.
             </p>
+
+            <figure class="figure">
+                <img src="images/spiral-tension-measurement.jpg"
+                     alt="Illustration of a tension measuring device travelling with the belt through every tier of a spiral conveyor, from infeed to outfeed"
+                     loading="lazy"
+                     onerror="this.parentNode.classList.add('missing')">
+                <div class="placeholder">images/spiral-tension-measurement.jpg</div>
+                <figcaption data-en="The tension measuring device travels with the belt from the infeed to the outfeed, recording the belt load on every tier of the spiral."
+                            data-es="El medidor de tensión viaja con la banda desde la entrada hasta la salida y registra la carga de la banda en cada nivel de la espiral."
+                            data-pt="O medidor de tensão percorre a espiral junto com a esteira, da entrada até a saída, registrando a carga da esteira em cada nível."
+                            data-it="Il misuratore di tensione viaggia con il nastro dall'ingresso all'uscita e registra il carico del nastro su ogni livello della spirale.">
+                    The tension measuring device travels with the belt from the infeed to the outfeed, recording the belt load on every tier of the spiral.
+                </figcaption>
+            </figure>
 
             <p data-en="The objective is to determine whether the belt is operating within its designed limits and to identify where excessive tension is being generated."
                data-es="El objetivo es determinar si la banda opera dentro de sus límites de diseño e identificar dónde se genera la tensión excesiva."
