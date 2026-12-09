@@ -218,6 +218,20 @@ footer {
 </style>
 <!-- Client access lock (page text stays visible to Google) -->
 <script src="calculator-lock.js" defer></script>
+<style id="bp-about-style">
+.bp-about{max-width:900px;margin:28px auto 8px;padding:24px 26px;background:#fff;border:1px solid #dbe5ee;border-radius:12px;
+  font-family:Arial,Helvetica,sans-serif;color:#1f2937;line-height:1.6;font-size:15.5px;box-sizing:border-box;text-align:left}
+.bp-about h2,.bp-about h3,.bp-about p,.bp-about li{text-align:left}
+.bp-about h2{margin:0 0 10px;font-size:21px;color:#082f49}
+.bp-about h3{margin:18px 0 6px;font-size:17px;color:#082f49}
+.bp-about p{margin:0 0 10px}
+.bp-about ul{margin:0 0 10px;padding-left:22px}
+.bp-about li{margin:3px 0}
+.bp-about a{color:#0369a1;font-weight:700}
+.bp-about + .bp-about{margin-top:14px}
+html[lang="pt"] .bp-about-pt-extra{display:none}
+@media (max-width:640px){.bp-about{margin:22px 12px 6px;padding:18px}}
+</style>
 </head>
 
 <body>
@@ -259,6 +273,22 @@ footer {
     </section>
 </main>
 
+<!-- About this calculator: start -->
+<section class="bp-about">
+<h2 data-i18n="about1">About this calculator</h2>
+<p data-i18n="about2">In a spiral conveyor, the belt leaves the drum and runs around terminal rollers and sprockets at the infeed, discharge, drive and take-up. This calculator gives the recommended minimum diameter for these terminals, based on the pitch of the spiral belt.</p>
+<p data-i18n="about3">Terminals that are too small make the belt links bend sharply and increase chordal action, which can cause link fatigue, wear, noise and uneven running. Use this value when designing a new spiral, when changing to a belt with a different pitch, or when checking an existing installation.</p>
+<p data-i18n="about4">The result is a general minimum. Larger diameters are often preferred, and the final value should be confirmed with the belt specification and the application requirements.</p>
+<p><span data-i18n="aboutRelated">Related:</span> <a href="spiral-belt-specification.html" data-i18n="aboutLink0">Spiral Belt Specification</a> · <a href="spiral-tension-calculator.html" data-i18n="aboutLink1">Spiral Tension Calculator</a></p>
+</section>
+<section class="bp-about bp-about-pt-extra" lang="pt">
+<h2>Em português: sobre esta calculadora</h2>
+<p>Em um transportador espiral, a esteira sai do tambor e passa por rolos e engrenagens nos terminais de entrada, saída, acionamento e esticador. Esta calculadora indica o diâmetro mínimo recomendado para esses terminais, de acordo com o passo da esteira espiral.</p>
+<p>Terminais pequenos demais fazem os elos da esteira dobrarem de forma brusca e aumentam o efeito poligonal, o que pode causar fadiga dos elos, desgaste, ruído e funcionamento irregular. Use este valor ao projetar um novo espiral, ao trocar para uma esteira com outro passo ou ao verificar uma instalação existente.</p>
+<p>O resultado é um mínimo geral. Diâmetros maiores costumam ser preferíveis, e o valor final deve ser confirmado com a especificação da esteira e os requisitos da aplicação.</p>
+<p>Relacionado: <a href='spiral-belt-specification.html'>Especificação de esteiras espirais</a> · <a href='spiral-tension-calculator.html'>Calculadora de tensão do espiral</a></p>
+</section>
+<!-- About this calculator: end -->
 <footer>
     BELTPRO — Trust the Pros
 </footer>
@@ -266,6 +296,13 @@ footer {
 <script>
 const translations = {
     en: {
+        about1: "About this calculator",
+        about2: "In a spiral conveyor, the belt leaves the drum and runs around terminal rollers and sprockets at the infeed, discharge, drive and take-up. This calculator gives the recommended minimum diameter for these terminals, based on the pitch of the spiral belt.",
+        about3: "Terminals that are too small make the belt links bend sharply and increase chordal action, which can cause link fatigue, wear, noise and uneven running. Use this value when designing a new spiral, when changing to a belt with a different pitch, or when checking an existing installation.",
+        about4: "The result is a general minimum. Larger diameters are often preferred, and the final value should be confirmed with the belt specification and the application requirements.",
+        aboutRelated: "Related:",
+        aboutLink0: "Spiral Belt Specification",
+        aboutLink1: "Spiral Tension Calculator",
         title: "Spiral Belt Minimum Terminal Diameter Calculator",
         subtitle: "Select the spiral belt pitch to determine the recommended minimum terminal diameter.",
         pitchLabel: "Belt pitch",
@@ -274,6 +311,13 @@ const translations = {
         disclaimer: "This calculator provides a general minimum diameter based on the selected pitch. Confirm the final terminal diameter with the belt manufacturer's specifications and application requirements."
     },
     pt: {
+        about1: "Sobre esta calculadora",
+        about2: "Em um transportador espiral, a esteira sai do tambor e passa por rolos e engrenagens nos terminais de entrada, saída, acionamento e esticador. Esta calculadora indica o diâmetro mínimo recomendado para esses terminais, de acordo com o passo da esteira espiral.",
+        about3: "Terminais pequenos demais fazem os elos da esteira dobrarem de forma brusca e aumentam o efeito poligonal, o que pode causar fadiga dos elos, desgaste, ruído e funcionamento irregular. Use este valor ao projetar um novo espiral, ao trocar para uma esteira com outro passo ou ao verificar uma instalação existente.",
+        about4: "O resultado é um mínimo geral. Diâmetros maiores costumam ser preferíveis, e o valor final deve ser confirmado com a especificação da esteira e os requisitos da aplicação.",
+        aboutRelated: "Relacionado:",
+        aboutLink0: "Especificação de esteiras espirais",
+        aboutLink1: "Calculadora de tensão do espiral",
         title: "Calculadora do Diâmetro Mínimo dos Terminais para Esteiras Espirais",
         subtitle: "Selecione o passo da esteira espiral para determinar o diâmetro mínimo recomendado dos terminais.",
         pitchLabel: "Passo da esteira",
@@ -282,6 +326,13 @@ const translations = {
         disclaimer: "Esta calculadora fornece um diâmetro mínimo geral com base no passo selecionado. Confirme o diâmetro final do terminal com as especificações do fabricante da esteira e os requisitos da aplicação."
     },
     es: {
+        about1: "Acerca de esta calculadora",
+        about2: "En un transportador espiral, la banda sale del tambor y pasa por rodillos y piñones terminales en la entrada, la salida, el accionamiento y el tensor. Esta calculadora indica el diámetro mínimo recomendado para estos terminales según el paso de la banda espiral.",
+        about3: "Los terminales demasiado pequeños hacen que los eslabones de la banda se doblen de forma brusca y aumentan el efecto poligonal, lo que puede causar fatiga de los eslabones, desgaste, ruido y un funcionamiento irregular. Use este valor al diseñar un nuevo espiral, al cambiar a una banda de otro paso o al revisar una instalación existente.",
+        about4: "El resultado es un mínimo general. A menudo se prefieren diámetros mayores, y el valor final debe confirmarse con la especificación de la banda y los requisitos de la aplicación.",
+        aboutRelated: "Relacionado:",
+        aboutLink0: "Especificación de bandas espirales",
+        aboutLink1: "Calculadora de tensión del espiral",
         title: "Calculadora del Diámetro Mínimo de Terminales para Bandas Espirales",
         subtitle: "Seleccione el paso de la banda espiral para determinar el diámetro mínimo recomendado de los terminales.",
         pitchLabel: "Paso de la banda",
@@ -290,6 +341,13 @@ const translations = {
         disclaimer: "Esta calculadora proporciona un diámetro mínimo general basado en el paso seleccionado. Confirme el diámetro final del terminal con las especificaciones del fabricante de la banda y los requisitos de la aplicación."
     },
     it: {
+        about1: "Informazioni su questo calcolatore",
+        about2: "In un trasportatore a spirale, il nastro lascia il tamburo e passa su rulli e pignoni terminali all'ingresso, all'uscita, al gruppo di trazione e al tenditore. Questo calcolatore indica il diametro minimo consigliato per questi terminali in base al passo del nastro a spirale.",
+        about3: "Terminali troppo piccoli fanno piegare bruscamente le maglie del nastro e aumentano l'effetto poligonale, causando fatica delle maglie, usura, rumore e funzionamento irregolare. Usare questo valore nella progettazione di una nuova spirale, nel passaggio a un nastro con passo diverso o nella verifica di un impianto esistente.",
+        about4: "Il risultato è un minimo generale. Spesso sono preferibili diametri maggiori e il valore finale va confermato con la specifica del nastro e i requisiti dell'applicazione.",
+        aboutRelated: "Correlati:",
+        aboutLink0: "Specifica dei nastri a spirale",
+        aboutLink1: "Calcolatore della tensione della spirale",
         title: "Calcolatore del Diametro Minimo dei Terminali per Nastri a Spirale",
         subtitle: "Selezionare il passo del nastro a spirale per determinare il diametro minimo consigliato dei terminali.",
         pitchLabel: "Passo del nastro",
