@@ -517,7 +517,178 @@
                 The System Radius is one-half of the drum diameter. Because the radius and belt width are expressed in the same unit, the resulting turn ratio is dimensionless.
             </p>
 
-            <div class="example-box">
+            
+<!-- Turn ratio drawing: start -->
+<figure class="turn-ratio-figure" style="margin:28px 0;padding:14px;border:1px solid #dbe5ee;border-radius:18px;background:#ffffff">
+<svg class="turn-ratio-drawing" viewBox="0 0 820 620" role="img" xmlns="http://www.w3.org/2000/svg"
+     aria-label="Top view of a spiral conveyor showing drum diameter, system radius and belt width"
+     style="width:100%;height:auto;display:block;font-family:Arial,Helvetica,sans-serif">
+<defs>
+  <marker id="trArrow" markerWidth="10" markerHeight="10" refX="5" refY="5" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 z" fill="#0b1f33"/>
+  </marker>
+  <marker id="trArrowO" markerWidth="10" markerHeight="10" refX="5" refY="5" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 z" fill="#b45309"/>
+  </marker>
+  <marker id="trArrowB" markerWidth="10" markerHeight="10" refX="5" refY="5" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 z" fill="#0f4c81"/>
+  </marker>
+</defs>
+<rect x="0" y="0" width="820" height="620" rx="18" fill="#ffffff"/>
+<rect x="22" y="20" width="128" height="30" rx="7" fill="#0b1f33"/>
+<text x="86" y="41" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle" data-en="TOP VIEW" data-es="VISTA SUPERIOR" data-pt="VISTA SUPERIOR" data-it="VISTA DALL&#x27;ALTO">TOP VIEW</text>
+<circle cx="290" cy="290" r="176.0" fill="none" stroke="#e0f2fe" stroke-width="110"/>
+<line x1="413.0" y1="290.0" x2="519.0" y2="290.0" stroke="#93c5fd" stroke-width="1.2"/>
+<line x1="412.5" y1="279.3" x2="518.1" y2="270.0" stroke="#93c5fd" stroke-width="1.2"/>
+<line x1="411.1" y1="268.6" x2="515.5" y2="250.2" stroke="#93c5fd" stroke-width="1.2"/>
+<line x1="408.8" y1="258.2" x2="511.2" y2="230.7" stroke="#93c5fd" stroke-width="1.2"/>
+<line x1="405.6" y1="247.9" x2="505.2" y2="211.7" stroke="#93c5fd" stroke-width="1.2"/>
+<line x1="401.5" y1="238.0" x2="497.5" y2="193.2" stroke="#93c5fd" stroke-width="1.2"/>
+<line x1="396.5" y1="228.5" x2="488.3" y2="175.5" stroke="#93c5fd" stroke-width="1.2"/>
+<line x1="390.8" y1="219.5" x2="477.6" y2="158.7" stroke="#93c5fd" stroke-width="1.2"/>
+<line x1="384.2" y1="210.9" x2="465.4" y2="142.8" stroke="#93c5fd" stroke-width="1.2"/>
+<line x1="377.0" y1="203.0" x2="451.9" y2="128.1" stroke="#93c5fd" stroke-width="1.2"/>
+<line x1="369.1" y1="195.8" x2="437.2" y2="114.6" stroke="#93c5fd" stroke-width="1.2"/>
+<line x1="360.5" y1="189.2" x2="421.3" y2="102.4" stroke="#93c5fd" stroke-width="1.2"/>
+<line x1="351.5" y1="183.5" x2="404.5" y2="91.7" stroke="#93c5fd" stroke-width="1.2"/>
+<line x1="342.0" y1="178.5" x2="386.8" y2="82.5" stroke="#93c5fd" stroke-width="1.2"/>
+<line x1="332.1" y1="174.4" x2="368.3" y2="74.8" stroke="#93c5fd" stroke-width="1.2"/>
+<line x1="321.8" y1="171.2" x2="349.3" y2="68.8" stroke="#93c5fd" stroke-width="1.2"/>
+<line x1="311.4" y1="168.9" x2="329.8" y2="64.5" stroke="#93c5fd" stroke-width="1.2"/>
+<line x1="300.7" y1="167.5" x2="310.0" y2="61.9" stroke="#93c5fd" stroke-width="1.2"/>
+<line x1="290.0" y1="167.0" x2="290.0" y2="61.0" stroke="#93c5fd" stroke-width="1.2"/>
+<line x1="279.3" y1="167.5" x2="270.0" y2="61.9" stroke="#93c5fd" stroke-width="1.2"/>
+<line x1="268.6" y1="168.9" x2="250.2" y2="64.5" stroke="#93c5fd" stroke-width="1.2"/>
+<line x1="258.2" y1="171.2" x2="230.7" y2="68.8" stroke="#93c5fd" stroke-width="1.2"/>
+<line x1="247.9" y1="174.4" x2="211.7" y2="74.8" stroke="#93c5fd" stroke-width="1.2"/>
+<line x1="238.0" y1="178.5" x2="193.2" y2="82.5" stroke="#93c5fd" stroke-width="1.2"/>
+<line x1="228.5" y1="183.5" x2="175.5" y2="91.7" stroke="#93c5fd" stroke-width="1.2"/>
+<line x1="219.5" y1="189.2" x2="158.7" y2="102.4" stroke="#93c5fd" stroke-width="1.2"/>
+<line x1="210.9" y1="195.8" x2="142.8" y2="114.6" stroke="#93c5fd" stroke-width="1.2"/>
+<line x1="203.0" y1="203.0" x2="128.1" y2="128.1" stroke="#93c5fd" stroke-width="1.2"/>
+<line x1="195.8" y1="210.9" x2="114.6" y2="142.8" stroke="#93c5fd" stroke-width="1.2"/>
+<line x1="189.2" y1="219.5" x2="102.4" y2="158.7" stroke="#93c5fd" stroke-width="1.2"/>
+<line x1="183.5" y1="228.5" x2="91.7" y2="175.5" stroke="#93c5fd" stroke-width="1.2"/>
+<line x1="178.5" y1="238.0" x2="82.5" y2="193.2" stroke="#93c5fd" stroke-width="1.2"/>
+<line x1="174.4" y1="247.9" x2="74.8" y2="211.7" stroke="#93c5fd" stroke-width="1.2"/>
+<line x1="171.2" y1="258.2" x2="68.8" y2="230.7" stroke="#93c5fd" stroke-width="1.2"/>
+<line x1="168.9" y1="268.6" x2="64.5" y2="250.2" stroke="#93c5fd" stroke-width="1.2"/>
+<line x1="167.5" y1="279.3" x2="61.9" y2="270.0" stroke="#93c5fd" stroke-width="1.2"/>
+<line x1="167.0" y1="290.0" x2="61.0" y2="290.0" stroke="#93c5fd" stroke-width="1.2"/>
+<line x1="167.5" y1="300.7" x2="61.9" y2="310.0" stroke="#93c5fd" stroke-width="1.2"/>
+<line x1="168.9" y1="311.4" x2="64.5" y2="329.8" stroke="#93c5fd" stroke-width="1.2"/>
+<line x1="171.2" y1="321.8" x2="68.8" y2="349.3" stroke="#93c5fd" stroke-width="1.2"/>
+<line x1="174.4" y1="332.1" x2="74.8" y2="368.3" stroke="#93c5fd" stroke-width="1.2"/>
+<line x1="178.5" y1="342.0" x2="82.5" y2="386.8" stroke="#93c5fd" stroke-width="1.2"/>
+<line x1="183.5" y1="351.5" x2="91.7" y2="404.5" stroke="#93c5fd" stroke-width="1.2"/>
+<line x1="189.2" y1="360.5" x2="102.4" y2="421.3" stroke="#93c5fd" stroke-width="1.2"/>
+<line x1="195.8" y1="369.1" x2="114.6" y2="437.2" stroke="#93c5fd" stroke-width="1.2"/>
+<line x1="203.0" y1="377.0" x2="128.1" y2="451.9" stroke="#93c5fd" stroke-width="1.2"/>
+<line x1="210.9" y1="384.2" x2="142.8" y2="465.4" stroke="#93c5fd" stroke-width="1.2"/>
+<line x1="219.5" y1="390.8" x2="158.7" y2="477.6" stroke="#93c5fd" stroke-width="1.2"/>
+<line x1="228.5" y1="396.5" x2="175.5" y2="488.3" stroke="#93c5fd" stroke-width="1.2"/>
+<line x1="238.0" y1="401.5" x2="193.2" y2="497.5" stroke="#93c5fd" stroke-width="1.2"/>
+<line x1="247.9" y1="405.6" x2="211.7" y2="505.2" stroke="#93c5fd" stroke-width="1.2"/>
+<line x1="258.2" y1="408.8" x2="230.7" y2="511.2" stroke="#93c5fd" stroke-width="1.2"/>
+<line x1="268.6" y1="411.1" x2="250.2" y2="515.5" stroke="#93c5fd" stroke-width="1.2"/>
+<line x1="279.3" y1="412.5" x2="270.0" y2="518.1" stroke="#93c5fd" stroke-width="1.2"/>
+<line x1="290.0" y1="413.0" x2="290.0" y2="519.0" stroke="#93c5fd" stroke-width="1.2"/>
+<line x1="300.7" y1="412.5" x2="310.0" y2="518.1" stroke="#93c5fd" stroke-width="1.2"/>
+<line x1="311.4" y1="411.1" x2="329.8" y2="515.5" stroke="#93c5fd" stroke-width="1.2"/>
+<line x1="321.8" y1="408.8" x2="349.3" y2="511.2" stroke="#93c5fd" stroke-width="1.2"/>
+<line x1="332.1" y1="405.6" x2="368.3" y2="505.2" stroke="#93c5fd" stroke-width="1.2"/>
+<line x1="342.0" y1="401.5" x2="386.8" y2="497.5" stroke="#93c5fd" stroke-width="1.2"/>
+<line x1="351.5" y1="396.5" x2="404.5" y2="488.3" stroke="#93c5fd" stroke-width="1.2"/>
+<line x1="360.5" y1="390.8" x2="421.3" y2="477.6" stroke="#93c5fd" stroke-width="1.2"/>
+<line x1="369.1" y1="384.2" x2="437.2" y2="465.4" stroke="#93c5fd" stroke-width="1.2"/>
+<line x1="377.0" y1="377.0" x2="451.9" y2="451.9" stroke="#93c5fd" stroke-width="1.2"/>
+<line x1="384.2" y1="369.1" x2="465.4" y2="437.2" stroke="#93c5fd" stroke-width="1.2"/>
+<line x1="390.8" y1="360.5" x2="477.6" y2="421.3" stroke="#93c5fd" stroke-width="1.2"/>
+<line x1="396.5" y1="351.5" x2="488.3" y2="404.5" stroke="#93c5fd" stroke-width="1.2"/>
+<line x1="401.5" y1="342.0" x2="497.5" y2="386.8" stroke="#93c5fd" stroke-width="1.2"/>
+<line x1="405.6" y1="332.1" x2="505.2" y2="368.3" stroke="#93c5fd" stroke-width="1.2"/>
+<line x1="408.8" y1="321.8" x2="511.2" y2="349.3" stroke="#93c5fd" stroke-width="1.2"/>
+<line x1="411.1" y1="311.4" x2="515.5" y2="329.8" stroke="#93c5fd" stroke-width="1.2"/>
+<line x1="412.5" y1="300.7" x2="518.1" y2="310.0" stroke="#93c5fd" stroke-width="1.2"/>
+<circle cx="290" cy="290" r="231" fill="none" stroke="#0f4c81" stroke-width="3"/>
+<circle cx="290" cy="290" r="121" fill="#f1f5f9" stroke="#0b1f33" stroke-width="3"/>
+<line x1="402.0" y1="290.0" x2="411.0" y2="290.0" stroke="#64748b" stroke-width="3"/>
+<line x1="400.3" y1="270.6" x2="409.2" y2="269.0" stroke="#64748b" stroke-width="3"/>
+<line x1="395.2" y1="251.7" x2="403.7" y2="248.6" stroke="#64748b" stroke-width="3"/>
+<line x1="387.0" y1="234.0" x2="394.8" y2="229.5" stroke="#64748b" stroke-width="3"/>
+<line x1="375.8" y1="218.0" x2="382.7" y2="212.2" stroke="#64748b" stroke-width="3"/>
+<line x1="362.0" y1="204.2" x2="367.8" y2="197.3" stroke="#64748b" stroke-width="3"/>
+<line x1="346.0" y1="193.0" x2="350.5" y2="185.2" stroke="#64748b" stroke-width="3"/>
+<line x1="328.3" y1="184.8" x2="331.4" y2="176.3" stroke="#64748b" stroke-width="3"/>
+<line x1="309.4" y1="179.7" x2="311.0" y2="170.8" stroke="#64748b" stroke-width="3"/>
+<line x1="290.0" y1="178.0" x2="290.0" y2="169.0" stroke="#64748b" stroke-width="3"/>
+<line x1="270.6" y1="179.7" x2="269.0" y2="170.8" stroke="#64748b" stroke-width="3"/>
+<line x1="251.7" y1="184.8" x2="248.6" y2="176.3" stroke="#64748b" stroke-width="3"/>
+<line x1="234.0" y1="193.0" x2="229.5" y2="185.2" stroke="#64748b" stroke-width="3"/>
+<line x1="218.0" y1="204.2" x2="212.2" y2="197.3" stroke="#64748b" stroke-width="3"/>
+<line x1="204.2" y1="218.0" x2="197.3" y2="212.2" stroke="#64748b" stroke-width="3"/>
+<line x1="193.0" y1="234.0" x2="185.2" y2="229.5" stroke="#64748b" stroke-width="3"/>
+<line x1="184.8" y1="251.7" x2="176.3" y2="248.6" stroke="#64748b" stroke-width="3"/>
+<line x1="179.7" y1="270.6" x2="170.8" y2="269.0" stroke="#64748b" stroke-width="3"/>
+<line x1="178.0" y1="290.0" x2="169.0" y2="290.0" stroke="#64748b" stroke-width="3"/>
+<line x1="179.7" y1="309.4" x2="170.8" y2="311.0" stroke="#64748b" stroke-width="3"/>
+<line x1="184.8" y1="328.3" x2="176.3" y2="331.4" stroke="#64748b" stroke-width="3"/>
+<line x1="193.0" y1="346.0" x2="185.2" y2="350.5" stroke="#64748b" stroke-width="3"/>
+<line x1="204.2" y1="362.0" x2="197.3" y2="367.8" stroke="#64748b" stroke-width="3"/>
+<line x1="218.0" y1="375.8" x2="212.2" y2="382.7" stroke="#64748b" stroke-width="3"/>
+<line x1="234.0" y1="387.0" x2="229.5" y2="394.8" stroke="#64748b" stroke-width="3"/>
+<line x1="251.7" y1="395.2" x2="248.6" y2="403.7" stroke="#64748b" stroke-width="3"/>
+<line x1="270.6" y1="400.3" x2="269.0" y2="409.2" stroke="#64748b" stroke-width="3"/>
+<line x1="290.0" y1="402.0" x2="290.0" y2="411.0" stroke="#64748b" stroke-width="3"/>
+<line x1="309.4" y1="400.3" x2="311.0" y2="409.2" stroke="#64748b" stroke-width="3"/>
+<line x1="328.3" y1="395.2" x2="331.4" y2="403.7" stroke="#64748b" stroke-width="3"/>
+<line x1="346.0" y1="387.0" x2="350.5" y2="394.8" stroke="#64748b" stroke-width="3"/>
+<line x1="362.0" y1="375.8" x2="367.8" y2="382.7" stroke="#64748b" stroke-width="3"/>
+<line x1="375.8" y1="362.0" x2="382.7" y2="367.8" stroke="#64748b" stroke-width="3"/>
+<line x1="387.0" y1="346.0" x2="394.8" y2="350.5" stroke="#64748b" stroke-width="3"/>
+<line x1="395.2" y1="328.3" x2="403.7" y2="331.4" stroke="#64748b" stroke-width="3"/>
+<line x1="400.3" y1="309.4" x2="409.2" y2="311.0" stroke="#64748b" stroke-width="3"/>
+<circle cx="290" cy="290" r="4.5" fill="#0b1f33"/>
+<line x1="278" y1="290" x2="302" y2="290" stroke="#0b1f33" stroke-width="1.5"/>
+<line x1="290" y1="278" x2="290" y2="302" stroke="#0b1f33" stroke-width="1.5"/>
+<line x1="175" y1="290" x2="405" y2="290" stroke="#b45309" stroke-width="2.5" marker-start="url(#trArrowO)" marker-end="url(#trArrowO)"/>
+<text x="290" y="276" font-size="14" font-weight="700" fill="#b45309" text-anchor="middle" data-en="Drum diameter (D)" data-es="Diámetro del tambor (D)" data-pt="Diâmetro do tambor (D)" data-it="Diametro del tamburo (D)">Drum diameter (D)</text>
+<line x1="290" y1="296" x2="290" y2="407" stroke="#0b1f33" stroke-width="2.5" marker-end="url(#trArrow)"/>
+<text x="300" y="352" font-size="13" font-weight="700" fill="#0b1f33" text-anchor="start" data-en="System radius" data-es="Radio del sistema" data-pt="Raio do sistema" data-it="Raggio del sistema">System radius</text>
+<text x="300" y="370" font-size="13" font-weight="700" fill="#0b1f33" text-anchor="start">R = D ÷ 2</text>
+<line x1="366.3" y1="192.3" x2="430.4" y2="110.3" stroke="#0f4c81" stroke-width="3" marker-start="url(#trArrowB)" marker-end="url(#trArrowB)"/>
+<line x1="398.4" y1="151.3" x2="446.8" y2="74.9" stroke="#0f4c81" stroke-width="1.2" stroke-dasharray="4 3"/>
+<text x="448.8370614547863" y="68.9373653663531" font-size="14" font-weight="700" fill="#0f4c81" text-anchor="start" data-en="Belt width (BW)" data-es="Ancho de banda (BW)" data-pt="Largura da esteira (BW)" data-it="Larghezza del nastro (BW)">Belt width (BW)</text>
+<line x1="258.7" y1="406.9" x2="228.7" y2="562" stroke="#64748b" stroke-width="1.2"/>
+<circle cx="258.7" cy="406.9" r="3.5" fill="#64748b"/>
+<text x="228.68289554259502" y="580" font-size="13" font-weight="700" fill="#64748b" text-anchor="middle" data-en="Inside edge" data-es="Borde interior" data-pt="Borda interna" data-it="Bordo interno">Inside edge</text>
+<line x1="135.4" y1="461.7" x2="100.4" y2="562" stroke="#64748b" stroke-width="1.2"/>
+<circle cx="135.4" cy="461.7" r="3.5" fill="#64748b"/>
+<text x="100.43082993110377" y="580" font-size="13" font-weight="700" fill="#64748b" text-anchor="middle" data-en="Outside edge" data-es="Borde exterior" data-pt="Borda externa" data-it="Bordo esterno">Outside edge</text>
+<text x="234" y="324" font-size="12" font-weight="800" fill="#64748b" text-anchor="middle" data-en="DRUM" data-es="TAMBOR" data-pt="TAMBOR" data-it="TAMBURO">DRUM</text>
+<rect x="121.1761780110599" y="163.86938069516907" width="68" height="20" rx="5" fill="#ffffff" opacity="0.9"/>
+<text x="155.1761780110599" y="178.86938069516907" font-size="12" font-weight="800" fill="#0f4c81" text-anchor="middle" data-en="BELT" data-es="BANDA" data-pt="ESTEIRA" data-it="NASTRO">BELT</text>
+<rect x="560" y="120" width="236" height="330" rx="14" fill="#f8fafc" stroke="#dbe5ee" stroke-width="1.5"/>
+<text x="678" y="154" font-size="16" font-weight="800" fill="#0b1f33" text-anchor="middle" data-en="System Turn Ratio" data-es="Turn Ratio del Sistema" data-pt="Turn Ratio do Sistema" data-it="Turn Ratio del Sistema">System Turn Ratio</text>
+<rect x="578" y="172" width="200" height="44" rx="9" fill="#0b1f33"/>
+<text x="678" y="200" font-size="18" font-weight="800" fill="#ffffff" text-anchor="middle">TR = R ÷ BW</text>
+<line x1="578" y1="240" x2="778" y2="240" stroke="#dbe5ee" stroke-width="1.5"/>
+<text x="678" y="268" font-size="15" font-weight="800" fill="#f59e0b" text-anchor="middle" data-en="Example" data-es="Ejemplo" data-pt="Exemplo" data-it="Esempio">Example</text>
+<text x="678" y="300" font-size="14" font-weight="700" fill="#0b1f33" text-anchor="middle">D = 2200 mm</text>
+<text x="678" y="328" font-size="14" font-weight="700" fill="#0b1f33" text-anchor="middle">R = 2200 ÷ 2 = 1100 mm</text>
+<text x="678" y="356" font-size="14" font-weight="700" fill="#0b1f33" text-anchor="middle">BW = 1000 mm</text>
+<rect x="578" y="382" width="200" height="44" rx="9" fill="#ecfdf5" stroke="#86efac"/>
+<text x="678" y="410" font-size="15" font-weight="800" fill="#166534" text-anchor="middle" data-en="TR = 1100 ÷ 1000 = 1.10" data-es="TR = 1100 ÷ 1000 = 1,10" data-pt="TR = 1100 ÷ 1000 = 1,10" data-it="TR = 1100 ÷ 1000 = 1,10">TR = 1100 ÷ 1000 = 1.10</text>
+<text x="410" y="604" font-size="12" font-weight="400" fill="#64748b" text-anchor="middle" data-en="Drawing to scale for the example: system radius 1.10 × belt width." data-es="Dibujo a escala para el ejemplo: radio del sistema 1,10 × ancho de banda." data-pt="Desenho em escala para o exemplo: raio do sistema 1,10 × largura da esteira." data-it="Disegno in scala per l&#x27;esempio: raggio del sistema 1,10 × larghezza del nastro.">Drawing to scale for the example: system radius 1.10 × belt width.</text>
+</svg>
+<figcaption style="margin-top:10px;color:#64748b;font-size:14px;text-align:center"
+  data-en="Top view of a spiral: the system radius (R) is half the drum diameter (D), and the belt width (BW) is measured from the inside edge to the outside edge."
+  data-es="Vista superior de una espiral: el radio del sistema (R) es la mitad del diámetro del tambor (D) y el ancho de la banda (BW) se mide del borde interior al borde exterior."
+  data-pt="Vista superior de um espiral: o raio do sistema (R) é a metade do diâmetro do tambor (D) e a largura da esteira (BW) é medida da borda interna até a borda externa."
+  data-it="Vista dall'alto di una spirale: il raggio del sistema (R) è la metà del diametro del tamburo (D) e la larghezza del nastro (BW) si misura dal bordo interno al bordo esterno.">Top view of a spiral: the system radius (R) is half the drum diameter (D), and the belt width (BW) is measured from the inside edge to the outside edge.</figcaption>
+</figure>
+<!-- Turn ratio drawing: end -->
+<div class="example-box">
                 <strong data-en="Example"
                         data-es="Ejemplo"
                         data-pt="Exemplo"
