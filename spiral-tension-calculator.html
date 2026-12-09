@@ -227,6 +227,20 @@
 </style>
 <!-- Client access lock (page text stays visible to Google) -->
 <script src="calculator-lock.js" defer></script>
+<style id="bp-about-style">
+.bp-about{max-width:900px;margin:28px auto 8px;padding:24px 26px;background:#fff;border:1px solid #dbe5ee;border-radius:12px;
+  font-family:Arial,Helvetica,sans-serif;color:#1f2937;line-height:1.6;font-size:15.5px;box-sizing:border-box;text-align:left}
+.bp-about h2,.bp-about h3,.bp-about p,.bp-about li{text-align:left}
+.bp-about h2{margin:0 0 10px;font-size:21px;color:#082f49}
+.bp-about h3{margin:18px 0 6px;font-size:17px;color:#082f49}
+.bp-about p{margin:0 0 10px}
+.bp-about ul{margin:0 0 10px;padding-left:22px}
+.bp-about li{margin:3px 0}
+.bp-about a{color:#0369a1;font-weight:700}
+.bp-about + .bp-about{margin-top:14px}
+html[lang="pt"] .bp-about-pt-extra{display:none}
+@media (max-width:640px){.bp-about{margin:22px 12px 6px;padding:18px}}
+</style>
 </head>
 <body>
 
@@ -324,6 +338,24 @@
     </div>
   </form>
 </div>
+<!-- About this calculator: start -->
+<section class="bp-about" lang="en">
+<h2>About this calculator</h2>
+<p>This calculator gives a preliminary estimate of the belt tension in a spiral conveyor, such as a spiral freezer, cooler or proofer, together with the total belt length and the drive torque. It is intended for early design work and for checking whether a belt and drive are suitable for a new or modified spiral system.</p>
+<p>The estimate takes into account the belt and product weight, the friction between the belt and the tier supports, the friction between the inside belt edge and the drum, the spiral geometry (inside radius, cage diameter, number of tiers and tier pitch), the overdrive, the initial take-up tension, the drive sprocket and the direction of travel. Upgoing and downgoing spirals behave differently, so select the correct direction.</p>
+<h3>Using the result</h3>
+<ul><li>Compare the spiral tension with the maximum allowable tension of the selected belt.</li><li>Use the drive torque as a starting point for drive and motor sizing.</li><li>On existing systems, confirm the estimate with tension measurements on site.</li></ul>
+<p>Related tools: <a href='max-allowable-tension-calculator.html'>Maximum Allowable Tension Calculator</a>, <a href='spiral-drive-motor-sizing-calculator.html'>Spiral Drive Motor Sizing Calculator</a> and <a href='measuring-spiral-belt-tension.html'>Measuring Spiral Belt Tension</a>.</p>
+</section>
+<section class="bp-about" lang="pt">
+<h2>Em português: sobre esta calculadora</h2>
+<p>Esta calculadora faz uma estimativa preliminar da tensão da esteira em um transportador espiral, como giro freezer, resfriador ou fermentadora espiral, junto com o comprimento total da esteira e o torque de acionamento. Ela serve para as primeiras etapas de projeto e para verificar se a esteira e o acionamento são adequados para um sistema espiral novo ou modificado.</p>
+<p>A estimativa considera o peso da esteira e do produto, o atrito entre a esteira e os trilhos de apoio, o atrito entre a borda interna da esteira e o tambor, a geometria do espiral (raio interno, diâmetro do tambor, número de camadas e passo entre camadas), o overdrive, a tensão inicial do esticador, a engrenagem de acionamento e o sentido de movimento. Espirais de subida e de descida se comportam de forma diferente, por isso selecione o sentido correto.</p>
+<h3>Como usar o resultado</h3>
+<ul><li>Compare a tensão do espiral com a tensão máxima admissível da esteira selecionada.</li><li>Use o torque de acionamento como ponto de partida para dimensionar o acionamento e o motor.</li><li>Em sistemas existentes, confirme a estimativa com medições de tensão em campo.</li></ul>
+<p>Ferramentas relacionadas: <a href='max-allowable-tension-calculator.html'>calculadora de tensão máxima admissível</a>, <a href='spiral-drive-motor-sizing-calculator.html'>dimensionamento do motor do espiral</a> e <a href='measuring-spiral-belt-tension.html'>medição de tensão da esteira espiral</a>.</p>
+</section>
+<!-- About this calculator: end -->
 
 <script>
   const API_URL = "https://spiral-tension-api.onrender.com/calculate";
