@@ -1,11 +1,11 @@
 /*
  * BELTPRO calculator lock
  * The page text stays readable (and indexable by Google); the calculator
- * inputs and buttons only work after a valid Client Access Code.
+ * inputs and buttons only work after a valid partner access code.
  * Uses the same code, token and API as the homepage and the app.
  */
 /* ===== ON / OFF SWITCH =====
- * true  = calculators locked (client code required)
+ * true  = calculators locked (access code required)
  * false = all calculators open to everyone
  */
 var BELTPRO_LOCK_ENABLED = true;
@@ -21,25 +21,25 @@ var BELTPRO_LOCK_ENABLED = true;
 
   var TEXT = {
     bar: {
-      en: "This calculator is available to BELTPRO clients. Enter your Client Access Code to use it.",
-      es: "Esta calculadora está disponible para clientes de BELTPRO. Ingrese su Código de Acceso del Cliente para usarla.",
-      pt: "Esta calculadora está disponível para clientes BELTPRO. Digite seu Código de Acesso do Cliente para utilizá-la.",
-      it: "Questo calcolatore è disponibile per i clienti BELTPRO. Inserisci il tuo Codice di Accesso Cliente per utilizzarlo."
+      en: "This calculator is available to BELTPRO partners. Enter your access code to use it.",
+      es: "Esta calculadora está disponible para socios de BELTPRO. Ingrese su código de acceso para usarla.",
+      pt: "Esta calculadora está disponível para parceiros BELTPRO. Digite seu código de acesso para utilizá-la.",
+      it: "Questo calcolatore è disponibile per i partner BELTPRO. Inserisci il tuo codice di accesso per utilizzarlo."
     },
     enter: { en: "Enter code", es: "Ingresar código", pt: "Inserir código", it: "Inserisci codice" },
     request: { en: "Request access", es: "Solicitar acceso", pt: "Solicitar acesso", it: "Richiedi accesso" },
-    title: { en: "Client Access", es: "Acceso del Cliente", pt: "Acesso do Cliente", it: "Accesso Cliente" },
+    title: { en: "Partner Access", es: "Acceso de Socios", pt: "Acesso de Parceiros", it: "Accesso Partner" },
     disclaimer: {
       en: "BELTPRO calculators provide preliminary engineering estimates for reference only. BELTPRO makes no warranty regarding their accuracy or suitability for a specific application. The user is responsible for verifying all values before using them for design, procurement, operation, maintenance or safety-related decisions.",
       es: "Las calculadoras de BELTPRO ofrecen estimaciones preliminares solo como referencia. BELTPRO no ofrece garantía sobre su precisión o idoneidad para una aplicación específica. El usuario es responsable de verificar todos los valores antes de utilizarlos para diseño, compras, operación, mantenimiento o decisiones de seguridad.",
       pt: "As calculadoras BELTPRO fornecem estimativas preliminares de engenharia apenas para referência. A BELTPRO não oferece garantia quanto à precisão ou adequação para uma aplicação específica. O usuário é responsável por verificar todos os valores antes de utilizá-los em projeto, aquisição, operação, manutenção ou decisões relacionadas à segurança.",
       it: "I calcolatori BELTPRO forniscono stime ingegneristiche preliminari solo come riferimento. BELTPRO non fornisce alcuna garanzia sulla loro accuratezza o idoneità per una specifica applicazione. L'utente è responsabile della verifica di tutti i valori prima di utilizzarli per progettazione, acquisti, funzionamento, manutenzione o sicurezza."
     },
-    label: { en: "Client Access Code", es: "Código de Acceso del Cliente", pt: "Código de Acesso do Cliente", it: "Codice di Accesso Cliente" },
+    label: { en: "Access Code", es: "Código de Acceso", pt: "Código de Acesso", it: "Codice di Accesso" },
     cancel: { en: "Cancel", es: "Cancelar", pt: "Cancelar", it: "Annulla" },
     unlock: { en: "I Understand – Unlock", es: "Entiendo – Desbloquear", pt: "Eu Entendo – Desbloquear", it: "Ho Capito – Sblocca" },
     checking: { en: "Checking access...", es: "Verificando acceso...", pt: "Verificando acesso...", it: "Verifica accesso..." },
-    invalid: { en: "Invalid Client Access Code.", es: "Código de Acceso del Cliente no válido.", pt: "Código de Acesso do Cliente inválido.", it: "Codice di Accesso Cliente non valido." },
+    invalid: { en: "Invalid access code.", es: "Código de acceso no válido.", pt: "Código de acesso inválido.", it: "Codice di accesso non valido." },
     unavailable: {
       en: "Unable to validate access right now. Please try again in a few seconds.",
       es: "No se puede validar el acceso en este momento. Inténtelo de nuevo en unos segundos.",
@@ -80,7 +80,7 @@ var BELTPRO_LOCK_ENABLED = true;
     store(VERIFIED_KEY, JSON.stringify({ token: token, at: Date.now() }));
   }
 
-  if (recentlyVerified()) return; // valid client: leave the page untouched
+  if (recentlyVerified()) return; // valid partner: leave the page untouched
 
   /* ---------- styles ---------- */
   var css =
