@@ -5,14 +5,42 @@
  * Uses the same code, token and API as the homepage and the app.
  */
 /* ===== ON / OFF SWITCH =====
- * true  = calculators locked (access code required)
+ * true  = the calculators NOT listed below are locked (access code required)
  * false = all calculators open to everyone
  */
 var BELTPRO_LOCK_ENABLED = true;
 
+/* ===== OPEN CALCULATORS =====
+ * Calculators in this list are free for everyone, even when the switch is true.
+ * To open or lock a calculator, add or remove its file name here.
+ * Every name needs quotes and a comma at the end of the line.
+ */
+var BELTPRO_OPEN_CALCULATORS = [
+  "belt-turn-ratio-calculator.html",
+  "belt-weight-calculator.html",
+  "curve-conveyor-radius-angle-calculator.html",
+  "flat-wire-belt-specification-converter.html",
+  "minimum-terminal-drum-diameter-calculator.html",
+  "minimum-turn-ratio-per-belt-type.html",
+  "shaft-keyway-size-calculator.html",
+  "spiral-belt-length-estimator.html",
+  "spiral-belt-minimum-terminal-diameter-calculator.html",
+  "system-turn-ratio-calculator.html",
+  "washburn-wire-gauge-converter.html",
+];
+
 (function () {
   "use strict";
   if (!BELTPRO_LOCK_ENABLED) return;
+
+  function pageName(path) {
+    var name = String(path || "").split("?")[0].split("#")[0].split("/").pop().toLowerCase();
+    return name.replace(/\.html?$/, "");
+  }
+  var thisPage = pageName(window.location.pathname);
+  var isOpenPage = (window.BELTPRO_OPEN_CALCULATORS || []).some(function (n) {
+    return pageName(n) === thisPage;
+  });
 
   var API = "https://spiral-tension-api.onrender.com";
   var TOKEN_KEY = "beltpro_client_access_token";
@@ -21,10 +49,16 @@ var BELTPRO_LOCK_ENABLED = true;
 
   var TEXT = {
     bar: {
-      en: "This calculator is available to BELTPRO partners. Enter your access code to use it.",
-      es: "Esta calculadora está disponible para socios de BELTPRO. Ingrese su código de acceso para usarla.",
-      pt: "Esta calculadora está disponível para parceiros BELTPRO. Digite seu código de acesso para utilizá-la.",
-      it: "Questo calcolatore è disponibile per i partner BELTPRO. Inserisci il tuo codice di accesso per utilizzarlo."
+      en: "BELTPRO online calculator. Enter your partner access code to calculate.",
+      es: "Calculadora online de BELTPRO. Ingrese su código de acceso de socio para calcular.",
+      pt: "Calculadora online BELTPRO. Digite seu código de acesso de parceiro para calcular.",
+      it: "Calcolatore online BELTPRO. Inserisci il tuo codice di accesso partner per calcolare."
+    },
+    invite: {
+      en: "Free BELTPRO online calculator. More advanced spiral and oven calculators are available to BELTPRO partners.",
+      es: "Calculadora online gratuita de BELTPRO. Hay calculadoras más avanzadas de espirales y hornos disponibles para socios de BELTPRO.",
+      pt: "Calculadora online gratuita BELTPRO. Calculadoras mais avançadas de espirais e fornos estão disponíveis para parceiros BELTPRO.",
+      it: "Calcolatore online gratuito BELTPRO. Calcolatori più avanzati per spirali e forni sono disponibili per i partner BELTPRO."
     },
     enter: { en: "Enter code", es: "Ingresar código", pt: "Inserir código", it: "Inserisci codice" },
     request: { en: "Request access", es: "Solicitar acceso", pt: "Solicitar acesso", it: "Richiedi accesso" },
@@ -81,6 +115,30 @@ var BELTPRO_LOCK_ENABLED = true;
   }
 
   if (recentlyVerified()) return; // valid partner: leave the page untouched
+
+  /* ---------- open calculators: no lock, only a small invitation ---------- */
+  if (isOpenPage) {
+    var showInvite = function () {
+      var st = document.createElement("style");
+      st.textContent =
+        "#bp-invite{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px 14px;padding:10px 16px;" +
+        "background:#e0f2fe;color:#082f49;font:600 14px/1.4 Arial,Helvetica,sans-serif;text-align:center;border-bottom:1px solid #7dd3fc}" +
+        "#bp-invite a{color:#0369a1;font-weight:800;text-decoration:underline;white-space:nowrap}";
+      document.head.appendChild(st);
+      var box = document.createElement("div");
+      box.id = "bp-invite";
+      box.innerHTML = '<span data-bp="invite"></span><a href="/index.html#contact" data-bp="request"></a>';
+      document.body.insertBefore(box, document.body.firstChild);
+      var tr = function () {
+        box.querySelectorAll("[data-bp]").forEach(function (el) { el.textContent = t(el.getAttribute("data-bp")); });
+      };
+      tr();
+      new MutationObserver(tr).observe(document.documentElement, { attributes: true, attributeFilter: ["lang"] });
+    };
+    if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", showInvite);
+    else showInvite();
+    return;
+  }
 
   /* ---------- styles ---------- */
   var css =
