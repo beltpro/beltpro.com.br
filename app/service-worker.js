@@ -1,5 +1,5 @@
 
-const CACHE_NAME = "beltpro-pwa-v2";
+const CACHE_NAME = "beltpro-pwa-v3";
 const APP_SHELL = [
   "./",
   "./index.html",
@@ -7,6 +7,7 @@ const APP_SHELL = [
   "./baking-ovens.html",
   "./belts.html",
   "./conveyors.html",
+  "./articles.html",
   "./styles.css",
   "./app.js",
   "./manifest.json",
